@@ -1,4 +1,6 @@
 //SPOJ : Aggressive cows
+//maximum possible minimum distance
+
 #include <bits/stdc++.h>
 #include <iostream>
 #include <vector>

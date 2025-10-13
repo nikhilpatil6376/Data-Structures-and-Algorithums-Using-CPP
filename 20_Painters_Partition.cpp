@@ -1,4 +1,5 @@
 //Hackerearth : Painter's Partition
+//minimum possible maximum time
 
 #include <iostream>
 #include <vector>
@@ -16,7 +17,7 @@ bool isPossible(vector<int> &arr, int n, int m, int MaxAllowedTime){  //O(n)
         }
     }
 
-    return painters <= m;
+    return painters == m;
 }
 
 int minTimeToPaint(vector<int> &arr, int n, int m) {

@@ -1,4 +1,5 @@
 //GFG: Allocate Minimum Pages
+//minimum possible maximum pages
 
 #include <iostream>
 #include <vector>
@@ -20,7 +21,7 @@ bool isValid(vector<int> &arr, int n, int m, int maxAllowedPages){ //O(n)
         }
     }
 
-    return students > m ? false : true;
+    return students == m ? true : false;
 }
 
 int allocateBook(vector<int> &arr, int n, int m){
@@ -51,8 +52,8 @@ int allocateBook(vector<int> &arr, int n, int m){
 }
 
 int main(){
-    //vector<int> arr = {2, 1, 3, 4};  //ans = 6
-    vector<int> arr = {15, 17, 20};  //ans = 32
+    vector<int> arr = {2, 1, 3, 4};  //ans = 6
+    //vector<int> arr = {15, 17, 20};  //ans = 32
     int n = arr.size(), m = 2;
     cout<<allocateBook(arr, n, m) << endl;
     return 0;

@@ -106,21 +106,21 @@ int main() {
     vector<int> arr = {3, 2, 1, 5, 6, 4};
     Node* root = buildBST(arr);
 
-    // inorder(root);
-    // cout<< endl;
+    inorder(root);
+    cout<< endl;
 
     // cout << search(root, 5) << endl; //1 : true
     // cout << search(root, 8) << endl; //0 : false
 
-    cout<<"Before : ";
-    inorder(root);
-    cout<< endl;
+    // cout<<"Before : ";
+    // inorder(root);
+    // cout<< endl;
 
-    delNode(root, 4);
+    // delNode(root, 4);
 
-    cout<<"After : ";
-    inorder(root);
-    cout<< endl;
+    // cout<<"After : ";
+    // inorder(root);
+    // cout<< endl;
 
     return 0;
 }
