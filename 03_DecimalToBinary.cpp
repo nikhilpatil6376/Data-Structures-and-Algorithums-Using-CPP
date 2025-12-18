@@ -3,7 +3,7 @@ using namespace std;
 
 int decimalTobinaryConvertor(int num){
     
-    int pow = 1;
+    int pow = 1;  //10^0
     int rem;
     int binaryNumber = 0;
 

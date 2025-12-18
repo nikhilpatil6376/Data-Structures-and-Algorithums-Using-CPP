@@ -2,7 +2,7 @@
 using namespace std;
 
 int binaryToDecimalConvertor(int num){
-    int pow = 1;
+    int pow = 1;  //2^0
     int rem;
     int decimalNumber = 0;
     
