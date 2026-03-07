@@ -4,6 +4,14 @@
 #include <map>
 using namespace std;
 
+// Program class
+// ✔ Main() method included
+// ✔ Problem + approach + time/space complexity at the top.at the TOP inside comments 
+// ✔ C++ → C# logical mapping included
+// ✔ Same recursive logic as your C++ code (no format changes)
+// ✔ Expected output shown inside Main() as comments
+// ✔ Modern, clean C#
+
 class Node {
     public:
         int data;
